@@ -1,0 +1,8 @@
+Indicator_Category,Default Unit,Metric Type,Sort Order,Display Name
+Forex Reserves,USD Billion,Stock,1,Foreign Exchange Reserves
+Repo Rate,%,Rate,2,Repo Rate
+Currency in Circulation,₹ Lakh Crore,Stock,3,Currency in Circulation
+Bank Credit,₹ Lakh Crore,Stock,4,Bank Credit
+Deposits Mobilisation,₹ Lakh Crore,Stock,5,Deposit Mobilisation
+Inflation CPI,%,Rate,6,Inflation (CPI)
+UPI Transactions,Billion Transactions,Flow,7,UPI Transactions
